@@ -1,7 +1,7 @@
 {
- "version": "1.3.8",
- "file": "AndyDuong_BHYT_Setup 1.3.8.exe",
- "url": "https://raw.githubusercontent.com/duongtrungthu1982-ship-it/BHYT-releases/main/AndyDuong_BHYT_Setup%201.3.8.exe",
- "sha256": "9363C03E55CB160780F12A069EB4A0F5112CAB1385BB56BF3C048E9B2D5C9B7D",
- "ghi_chu": "Tự hỏi, tải và cài bản mới khi mở phần mềm."
+ "version": "1.3.9",
+ "file": "AndyDuong_BHYT_Setup 1.3.9.exe",
+ "url": "https://raw.githubusercontent.com/duongtrungthu1982-ship-it/BHYT-releases/main/AndyDuong_BHYT_Setup%201.3.9.exe",
+ "sha256": "4DFEA12C07881491B63CE0C2A3BDEF612142C806D87781E3E7434AD1BF3DD6F1",
+ "ghi_chu": "Kiểm tương tác thuốc QĐ 5948, căn cứ TT 37/2024, bỏ qua bảng chấm công, báo rõ mã bệnh kèm theo còn thiếu."
 }
