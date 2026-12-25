@@ -1,7 +1,7 @@
 {
- "version": "1.4.0",
- "file": "AndyDuong_BHYT_Setup 1.4.0.exe",
- "url": "https://raw.githubusercontent.com/duongtrungthu1982-ship-it/BHYT-releases/main/AndyDuong_BHYT_Setup%201.4.0.exe",
- "sha256": "DD419159061D4283CB3700924831DD83F6AE8FC0606EAC13FDA0A7D05E4EED0D",
- "ghi_chu": "Nút Bản quyền, Pháp lý gọn ở góc phải; số phiên bản ở góc dưới. Kiểm tương tác thuốc QĐ 5948, căn cứ TT 37/2024, bỏ qua bảng chấm công, báo rõ mã bệnh kèm theo còn thiếu."
+ "version": "1.4.1",
+ "file": "AndyDuong_BHYT_Setup 1.4.1.exe",
+ "url": "https://raw.githubusercontent.com/duongtrungthu1982-ship-it/BHYT-releases/main/AndyDuong_BHYT_Setup%201.4.1.exe",
+ "sha256": "A74CB54BF41C379641928EB312D417BF72FAB4582139BC4A627442C2763CB2F1",
+ "ghi_chu": "Thêm 5 hướng dẫn tim mạch, đột quỵ của Bộ Y tế; thuốc hạ mỡ, chạy thận, LDL-C, khám cùng nội soi hoặc thay băng, HbA1c theo góp ý; nút bấm có hiệu ứng, Chấm công đổi màu khi chọn."
 }
